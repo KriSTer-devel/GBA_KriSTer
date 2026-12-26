@@ -1,0 +1,23 @@
+{
+  "core_id": "gba",
+  "krister_repo": "https://github.com/KriSTer-devel/GBA_KriSTer",
+  "name": "Game Boy Advance",
+  "category": "Console",
+  "upstream_repo": "https://github.com/MiSTer-devel/GBA_MiSTer.git",
+  "upstream_commit": "93790a023395bbd90e5eaf4dfb2cb5910afd55f5",
+  "template_repo": "https://github.com/KriSTer-devel/Template_KriSTer",
+  "main_repo": "https://github.com/KriSTer-devel/Main_KriSTer",
+  "vivado_tcl": "kv260/build_gba_kv260.tcl",
+  "rtl_file_count": 18,
+  "pll": {
+    "vco_mhz": 1258.333,
+    "err_pct": 0.0067,
+    "mult_f": 75.5,
+    "divclk_divide": 3,
+    "clk0_divide_f": 12.5,
+    "clk1_divide": 25,
+    "clk2_divide": 13
+  },
+  "verification_status": "WIP \u2014 VIVADO IMPLEMENTATION IN PROGRESS",
+  "hdmi_status": "WIP \u2014 synthesis passed; impl_1 running"
+}

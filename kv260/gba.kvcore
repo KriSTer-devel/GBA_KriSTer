@@ -1,0 +1,15 @@
+# KV260 Drop-In MiSTer Core Manifest: Gba
+id=gba
+name=Gba (MiSTer KV260)
+category=Console
+description=Upstream MiSTer-devel Gba core ported to AMD Kria KV260 (URAM288 0-BRAM kit)
+bitstream=/lib/firmware/mister-gba/mister_gba_kv260.bit.bin
+dtbo=/lib/firmware/mister-gba/mister_gba_kv260.dtbo
+overlay=mister-gba
+launcher=/usr/local/bin/kv260-hps-daemon
+args=--base 0x80000000 --core gba
+hps_daemon=1
+hps_base=0x80000000
+config_section=gba
+nvram_dir=/media/fat/config/nvram/gba
+enabled=1
