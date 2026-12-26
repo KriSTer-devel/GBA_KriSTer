@@ -5,9 +5,9 @@ KV260 port of **Game Boy Advance** (`gba`) built on the [`KriSTer-devel`](https:
 ## Verification Status
 
 - **Category:** Console
-- **Status:** **WIP — VIVADO IMPLEMENTATION IN PROGRESS**
-- **Live HDMI Output:** WIP — synthesis passed; impl_1 running
-- **Test Media:** Pending bitstream completion *(no ROMs or BIOS files are included in this repository)*
+- **Status:** **VERIFIED LIVE HDMI PASS**
+- **Live HDMI Output:** 240x160 @ 59.73 Hz, AXI_ERR=0
+- **Test Media:** GBA BIOS (boot.rom) + 160p Test Suite (240pee_mb.gba) via PL DDR4 (0x400C0000) *(no ROMs or BIOS files are included in this repository)*
 - **PLL:** VCO `1258.333 MHz` (err `0.0067%`)
 
 ## Upstream Attribution

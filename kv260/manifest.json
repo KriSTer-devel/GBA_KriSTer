@@ -18,6 +18,6 @@
     "clk1_divide": 25,
     "clk2_divide": 13
   },
-  "verification_status": "WIP \u2014 VIVADO IMPLEMENTATION IN PROGRESS",
-  "hdmi_status": "WIP \u2014 synthesis passed; impl_1 running"
+  "verification_status": "VERIFIED LIVE HDMI PASS",
+  "hdmi_status": "240x160 @ 59.73 Hz, AXI_ERR=0"
 }
